@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Título de la página y de la vista previa (WhatsApp) -->
+    <title>Mi inventario de coleccion (v.01)</title>
+    <meta property="og:title" content="Mi inventario Basico de coleccion" />
+    <!-- Descripción corta y atractiva -->
+    <meta property="og:description" content="Inventario Basico de coleccion >UCLA-DCyT<" />
+    <!-- Imagen que se muestra en WhatsApp (logo o imagen destacada, 800x418 px recomendado) -->
+    <meta property="og:image" content="https://mi-inventario-de-colecion-v01.vercel.app/resources/logo.png" />
+    <!-- URL del proyecto -->
+    <meta property="og:url" content="https://mi-inventario-de-colecion-v01.vercel.app/" />
+    <!-- Tipo de contenido -->
+    <meta property="og:type" content="website" />
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./resources/favicon.png">
+    <!-- Estilos CSS -->
+    <link rel="stylesheet" href="styles.css?v251103-1750" />
+    <style>
+      body {
+        font-family: sans-serif;
+        max-width: 600px;
+        margin: auto;
+      }
+      table {
+        border-collapse: collapse;
+        width: 100%;
+        font-size: 12px;
+      }
+      th,
+      td {
+        border: 1px solid #cccccc;
+        padding: 6px;
+        text-align: left;
+      }
+      th {
+        background-color: #f4f4f4;
+      }
+      button {
+        margin: 2px;
+      }
+      section {
+        margin-top: 15px;
+      }
+      #inventario_divArticulosRegistrados {
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <h3>INVENTARIO BÁSICO DE COLECCIÓN</h3>
+
+    <section id="inventario">
+      <div>
+        <button id="inventario_btAgregarItem">Agregar Artículo</button>
+      </div>
+    </section>
+
+    <section>
+      <strong>Ordenar por:</strong>
+      <button id="inventario_btOrdenarTitulo">Título</button>
+      <button id="inventario_btOrdenarDueno">Dueño</button>
+      <button id="inventario_btOrdenarCantidad">Cantidad</button>
+      <button id="inventario_btOrdenarFecha">Fecha Reg.</button>
+    </section>
+
+    <section>
+      <h4>ARTÍCULOS REGISTRADOS</h4>
+      <div id="inventario_divArticulosRegistrados"></div>
+    </section>
+
+    <script type="module">
+      // -> Importamos el Cl_index (del inventario)
+      import Cl_index from "./dist/Cl_index.js";
+      new Cl_index();
+    </script>
+  </body>
+</html>
